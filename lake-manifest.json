@@ -1,11 +1,11 @@
-{"version": "1.1.0",
+{"version": "1.3.0",
  "packagesDir": ".lake/packages",
  "packages":
  [{"url": "https://github.com/Seasawher/mdgen",
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "ade39bc8d6e8a1f361e83b7064eff70d566fcf77",
+   "rev": "e5a7d84b631812416d65c32a28592de1009c4c6c",
    "name": "mdgen",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
@@ -15,11 +15,12 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "cacb481a1eaa4d7d4530a27b606c60923da21caf",
+   "rev": "176e4337311004b244d9b1ff6574406153a40960",
    "name": "Cli",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
    "configFile": "lakefile.toml"}],
  "name": "«Lean Book»",
- "lakeDir": ".lake"}
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
